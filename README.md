@@ -756,7 +756,7 @@ Beak: “Life is short but living is the longest thing I’ll ever do.”
 Beak: “I’m going to say something stupid.”
 Squeak: “You can do anything.”
  ---
-Beak: “My freedom versus your right to be chosen. Greedy aren’t I?”
+Beak: “I want the freedom to choose. I use it to choose nothing.”
  ---
 Squeak: “If I can’t afford to skip your ads, then I definitely can’t buy whatever you’re selling.”
  ---
