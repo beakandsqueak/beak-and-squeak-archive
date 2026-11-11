@@ -753,8 +753,8 @@ Squeak: “I walk like I’m running late to get home.”
  ---
 Beak: “Life is short but living is the longest thing I’ll ever do.”
  ---
-Beak: “I’m going to say something stupid.”
-Squeak: “You can do anything.”
+Beak: “Knowledge is key.”
+Squeak: “Then I need help. I’m locked out!”
  ---
 Beak: “I want the freedom to choose. I use it to choose nothing.”
  ---
@@ -762,4 +762,11 @@ Squeak: “If I can’t afford to skip your ads, then I definitely can’t buy w
  ---
 Squeak: “People avoid love just to skip the pain.”
 Beak: “Yeah hell is safer than heaven.”
+ ---
+Squeak: “The hard part about forgetting something is remembering to forget it.”
+ ---
+Beak: “I’m bored. But with my phone, I’m bored faster.”
+ ---
+Beak: “Nobody likes everyone.”
+Squeak: “Oh. Do I know ‘everyone’?”
  ---
