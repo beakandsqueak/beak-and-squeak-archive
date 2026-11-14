@@ -758,7 +758,7 @@ Squeak: “Then I need help. I’m locked out!”
  ---
 Beak: “I want the freedom to choose. I use it to choose nothing.”
  ---
-Squeak: “If I can’t afford to skip your ads, then I definitely can’t buy whatever you’re selling.”
+Squeak: “If I can’t afford to skip your ads, then I definitely can’t afford whatever you’re selling.”
  ---
 Squeak: “People avoid love just to skip the pain.”
 Beak: “Yeah hell is safer than heaven.”
