@@ -1,6 +1,6 @@
 # Beak & Squeak — Archive
 
-Beak and Squeak is a cartoon/street art project.
+Beak and Squeak is a cartoon/street art project based in London, with sightings in Berlin, Krakow, Madrid, Naples, Paris, Hamburg, Miami, Bucharest, Amsterdam, Barcelona, Marseille, Budapest, Brighton, Margate, Edinburgh, Brussels, and Bologna.  
 
 This is a complete written archive of every Beak & Squeak. I'll update it regularly.
 
@@ -739,8 +739,8 @@ Squeak: “I know how to fix everything, as long as I don’t actually have to.�
  ---
 Beak: “I know I don’t deserve anything, but when I try really hard, I think I do.”
  ---
-Beak: “Stop looking at your notes and photos.”
-Squeak: “But they’re my old friends.”
+Beak: “I plan to fail.”
+Squeak: “I fail to plan.”
  ---
 Beak: "I use big words just to hide in them."
  ---
@@ -767,6 +767,17 @@ Squeak: “The hard part about forgetting something is remembering to forget it.
  ---
 Beak: “I’m bored. But with my phone, I’m bored faster.”
  ---
-Beak: “Nobody likes everyone.”
-Squeak: “Oh. Do I know ‘everyone’?”
+Squeak: “Is that true?”
+Beak: “Who cares? It’s believable.”
+ ---
+Beak: “If your people don’t like me, it’s because you talk too much.”
+ ---
+Squeak: “I’m having opinions even I don’t agree with.”
+ ---
+Squeak: “Changing is too hard.”
+Beak: “Then only talk about it. Your brain won’t know the difference.”
+ ---
+Squeak: “I need an A.I. that’ll make everyone shut up about A.I.”
+ ---
+Beak: “I can’t afford the disadvantages of trying to be rich.”
  ---
