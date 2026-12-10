@@ -1,6 +1,6 @@
 # Beak & Squeak — Archive
 
-Beak and Squeak is a cartoon/street art project based in London, with sightings in Berlin, Krakow, Madrid, Naples, Paris, Hamburg, Miami, Bucharest, Amsterdam, Barcelona, Marseille, Budapest, Brighton, Margate, Edinburgh, Brussels, and Bologna.  
+Beak and Squeak is a cartoon/street art project based in London, with sightings in Berlin, Krakow, Madrid, Naples, Paris, Hamburg, Miami, Bucharest, Amsterdam, Barcelona, Marseille, Budapest, Brighton, Margate, Brussels, and Bologna.  
 
 This is a complete written archive of every Beak & Squeak. I'll update it regularly.
 
